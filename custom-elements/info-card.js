@@ -45,7 +45,7 @@ class InfoCard extends HTMLElement {
           color: white;
           border: 8px solid black;
           border-radius: 12px;
-          background: maroon;
+          background: rebeccapurple;
         }
 
         .sub-row {
