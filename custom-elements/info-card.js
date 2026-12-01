@@ -29,9 +29,9 @@ class InfoCard extends HTMLElement {
   render() {
     // These are the attributes on the element, for ex:
     // <info-card title="Capstone" prof="Nick Briz">
-    const title = this.getAttribute('title')
-    const num = this.getAttribute('num')
-    const prof = this.getAttribute('prof')
+    const title_0 = this.getAttribute('title')
+    const num_0 = this.getAttribute('num')
+    const prof_0 = this.getAttribute('prof')
 
     // here's the custom element's internal CSS and HTML
     // since it's a JS string it unfortunately doesn't have
@@ -55,11 +55,11 @@ class InfoCard extends HTMLElement {
         }
       </style>
 
-      <h1>${title}</h1>
+      <h1>${title_0}</h1>
 
       <div class="sub-row">
-        <span>MADD ${num}</span>
-        <span>Professor ${prof}</span>
+        <span>MADD ${num_0}</span>
+        <span>Professor ${prof_0}</span>
       </div>`
   }
 

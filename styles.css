@@ -16,6 +16,7 @@ info-card {
 }
 
 button {
-  
+  background-color: rebeccapurple;
+  color: white;
   cursor: pointer;
 }
